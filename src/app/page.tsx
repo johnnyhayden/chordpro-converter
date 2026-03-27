@@ -1,7 +1,5 @@
+import ConverterPage from "../components/ConverterPage";
+
 export default function Home() {
-  return (
-    <main>
-      <div>Hello world!</div>
-    </main>
-  );
+  return <ConverterPage />;
 }
